@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html>
+     <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Mukta+Mahee:wght@200;300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Mukta+Mahee:wght@200;300;400;500;600;700;800&display=swap');
+</style>
+    <title>Gallery</title>
+ </head>
+<body>
+    <img id="logo" class="logo-desktop" src="images/desktoplogo2.jpg" alt="Tacturi Logo">
+    <img class="logo-mobile" src="images/logo.png" alt="Tacturi Logo">
+
+    <div class="site-nav">
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776; Menu</button>
+        <ul>
+            <li><a href="index.html" class="mukta-mahee-regular">Home</a></li>
+            <li><a href="about.html" class="mukta-mahee-regular">About</a></li>
+            <li><a href="commissions.html" class="mukta-mahee-regular">Commissions</a></li>
+            <li><a href="gallery.html" class="mukta-mahee-regular">Gallery</a></li>
+            <li><a href="contact.html" class="mukta-mahee-regular">Contact</a></li>
+        </ul>
+    </div>
+    <script src="Nav.js"></script>
+
+    <h2 class="section-title gallery-header">Gallery</h2>
+
+    <!-- Thumbnail grid -->
+    <div class="row">
+      <div class="column">
+        <img src="images/cats/AbbyT_commission.jpg" onclick="openModal();currentSlide(1)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/Allie_commission.jpg" onclick="openModal();currentSlide(2)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/AmeliaJ_commission.jpg" onclick="openModal();currentSlide(3)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/AuburnW_commission3.jpg" onclick="openModal();currentSlide(4)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/AnaliseV_commission.jpg" onclick="openModal();currentSlide(5)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/AuburnW_commission6.jpg" onclick="openModal();currentSlide(6)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/AuburnW_commission1.jpg" onclick="openModal();currentSlide(7)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/EllianaB_commission.jpg" onclick="openModal();currentSlide(8)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/AuburnW_commission2.jpg" onclick="openModal();currentSlide(9)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/EmilyG_commission.jpg" onclick="openModal();currentSlide(10)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/AuburnW_commission4.jpg" onclick="openModal();currentSlide(11)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/FrancescaC_commission.jpg" onclick="openModal();currentSlide(12)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/AuburnW_commission7.jpg" onclick="openModal();currentSlide(13)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/GabrielleW_commission1.jpg" onclick="openModal();currentSlide(14)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/Bailey_commission.jpg" onclick="openModal();currentSlide(15)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/GabrielleW_commission2.jpg" onclick="openModal();currentSlide(16)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/Batman_commission.jpg" onclick="openModal();currentSlide(17)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/HaleyB_commission2.jpg" onclick="openModal();currentSlide(18)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/Bumby_commission.jpg" onclick="openModal();currentSlide(19)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/JadeB_commission.jpg" onclick="openModal();currentSlide(20)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/ElizaG_commission.jpg" onclick="openModal();currentSlide(21)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/JaimeG_commssion.jpg" onclick="openModal();currentSlide(22)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/HaleyB_commission1.jpg" onclick="openModal();currentSlide(23)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/Jess_commission2.jpg" onclick="openModal();currentSlide(24)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/HollyC_commission.jpg" onclick="openModal();currentSlide(25)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/JoshuaR_commission1.jpg" onclick="openModal();currentSlide(26)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/Indi_commission1.jpg" onclick="openModal();currentSlide(27)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/JoshuaR_commission2.jpg" onclick="openModal();currentSlide(28)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/Jade_commission2.jpg" onclick="openModal();currentSlide(29)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/KallieM_commission.jpg" onclick="openModal();currentSlide(30)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/JaydenJ_commission1.jpg" onclick="openModal();currentSlide(31)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/KaylaH_commission1.jpg" onclick="openModal();currentSlide(32)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/JaydenJ_commission2.jpg" onclick="openModal();currentSlide(33)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/LaurenC_commission1.jpg" onclick="openModal();currentSlide(34)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/Jess_commission1.jpg" onclick="openModal();currentSlide(35)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/LiviaB_commission.jpg" onclick="openModal();currentSlide(36)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/KaylaH_commission2.jpg" onclick="openModal();currentSlide(37)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/LorisL_commission2.jpg" onclick="openModal();currentSlide(38)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/Kittykitty_commission.jpg" onclick="openModal();currentSlide(39)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/Millie_commission.jpg" onclick="openModal();currentSlide(40)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/LaurenC_commission2.jpg" onclick="openModal();currentSlide(41)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/Miryam_commission.jpg" onclick="openModal();currentSlide(42)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/LaurenC_commission3.jpg" onclick="openModal();currentSlide(43)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/SarahS_commission.jpg" onclick="openModal();currentSlide(44)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/LorisL_commission1.jpg" onclick="openModal();currentSlide(45)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/SkylarU_commission.jpg" onclick="openModal();currentSlide(46)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/MacyH_commission.jpg" onclick="openModal();currentSlide(47)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/ToddG_commission.jpg" onclick="openModal();currentSlide(48)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/MacyH_commission1.jpg" onclick="openModal();currentSlide(49)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/ToddG_commission2.jpg" onclick="openModal();currentSlide(50)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/MadisonS_commission.jpg" onclick="openModal();currentSlide(51)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/ToddG_commission3.jpg" onclick="openModal();currentSlide(52)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/Maggie_commission.jpg" onclick="openModal();currentSlide(53)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/ToddG_commission4.jpg" onclick="openModal();currentSlide(54)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/MercedesG_commission.jpg" onclick="openModal();currentSlide(55)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/VictoriaM_commission.jpg" onclick="openModal();currentSlide(56)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/Moose_commission.jpg" onclick="openModal();currentSlide(57)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/dogs/Yorkies_commission.jpg" onclick="openModal();currentSlide(58)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/Oliver_commission.jpg" onclick="openModal();currentSlide(59)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/ParkerF_commission.jpg" onclick="openModal();currentSlide(60)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/Phoebe_commission.jpg" onclick="openModal();currentSlide(61)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/Sabine_commission.jpg" onclick="openModal();currentSlide(62)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/Scratch_commission.jpg" onclick="openModal();currentSlide(63)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/Skinny1_commission.jpg" onclick="openModal();currentSlide(64)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/Skinny2_commission.jpg" onclick="openModal();currentSlide(65)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/SophieS_commission.jpg" onclick="openModal();currentSlide(66)" class="hover-shadow cursor">
+      </div>
+      <div class="column">
+        <img src="images/cats/Yeilin_commssion.jpg" onclick="openModal();currentSlide(67)" class="hover-shadow cursor">
+      </div>
+    </div>
+
+    <!-- Lightbox modal -->
+    <div id="myModal" class="modal">
+      <span class="close cursor" onclick="closeModal()">&times;</span>
+      <div class="modal-content">
+
+        <div class="mySlides">
+          <div class="numbertext">1 / 67</div>
+          <img src="images/cats/AbbyT_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">2 / 67</div>
+          <img src="images/dogs/Allie_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">3 / 67</div>
+          <img src="images/cats/AmeliaJ_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">4 / 67</div>
+          <img src="images/dogs/AuburnW_commission3.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">5 / 67</div>
+          <img src="images/cats/AnaliseV_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">6 / 67</div>
+          <img src="images/dogs/AuburnW_commission6.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">7 / 67</div>
+          <img src="images/cats/AuburnW_commission1.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">8 / 67</div>
+          <img src="images/dogs/EllianaB_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">9 / 67</div>
+          <img src="images/cats/AuburnW_commission2.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">10 / 67</div>
+          <img src="images/dogs/EmilyG_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">11 / 67</div>
+          <img src="images/cats/AuburnW_commission4.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">12 / 67</div>
+          <img src="images/dogs/FrancescaC_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">13 / 67</div>
+          <img src="images/cats/AuburnW_commission7.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">14 / 67</div>
+          <img src="images/dogs/GabrielleW_commission1.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">15 / 67</div>
+          <img src="images/cats/Bailey_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">16 / 67</div>
+          <img src="images/dogs/GabrielleW_commission2.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">17 / 67</div>
+          <img src="images/cats/Batman_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">18 / 67</div>
+          <img src="images/dogs/HaleyB_commission2.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">19 / 67</div>
+          <img src="images/cats/Bumby_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">20 / 67</div>
+          <img src="images/dogs/JadeB_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">21 / 67</div>
+          <img src="images/cats/ElizaG_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">22 / 67</div>
+          <img src="images/dogs/JaimeG_commssion.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">23 / 67</div>
+          <img src="images/cats/HaleyB_commission1.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">24 / 67</div>
+          <img src="images/dogs/Jess_commission2.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">25 / 67</div>
+          <img src="images/cats/HollyC_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">26 / 67</div>
+          <img src="images/dogs/JoshuaR_commission1.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">27 / 67</div>
+          <img src="images/cats/Indi_commission1.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">28 / 67</div>
+          <img src="images/dogs/JoshuaR_commission2.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">29 / 67</div>
+          <img src="images/cats/Jade_commission2.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">30 / 67</div>
+          <img src="images/dogs/KallieM_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">31 / 67</div>
+          <img src="images/cats/JaydenJ_commission1.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">32 / 67</div>
+          <img src="images/dogs/KaylaH_commission1.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">33 / 67</div>
+          <img src="images/cats/JaydenJ_commission2.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">34 / 67</div>
+          <img src="images/dogs/LaurenC_commission1.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">35 / 67</div>
+          <img src="images/cats/Jess_commission1.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">36 / 67</div>
+          <img src="images/dogs/LiviaB_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">37 / 67</div>
+          <img src="images/cats/KaylaH_commission2.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">38 / 67</div>
+          <img src="images/dogs/LorisL_commission2.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">39 / 67</div>
+          <img src="images/cats/Kittykitty_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">40 / 67</div>
+          <img src="images/dogs/Millie_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">41 / 67</div>
+          <img src="images/cats/LaurenC_commission2.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">42 / 67</div>
+          <img src="images/dogs/Miryam_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">43 / 67</div>
+          <img src="images/cats/LaurenC_commission3.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">44 / 67</div>
+          <img src="images/dogs/SarahS_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">45 / 67</div>
+          <img src="images/cats/LorisL_commission1.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">46 / 67</div>
+          <img src="images/dogs/SkylarU_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">47 / 67</div>
+          <img src="images/cats/MacyH_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">48 / 67</div>
+          <img src="images/dogs/ToddG_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">49 / 67</div>
+          <img src="images/cats/MacyH_commission1.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">50 / 67</div>
+          <img src="images/dogs/ToddG_commission2.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">51 / 67</div>
+          <img src="images/cats/MadisonS_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">52 / 67</div>
+          <img src="images/dogs/ToddG_commission3.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">53 / 67</div>
+          <img src="images/cats/Maggie_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">54 / 67</div>
+          <img src="images/dogs/ToddG_commission4.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">55 / 67</div>
+          <img src="images/cats/MercedesG_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">56 / 67</div>
+          <img src="images/dogs/VictoriaM_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">57 / 67</div>
+          <img src="images/cats/Moose_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">58 / 67</div>
+          <img src="images/dogs/Yorkies_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">59 / 67</div>
+          <img src="images/cats/Oliver_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">60 / 67</div>
+          <img src="images/cats/ParkerF_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">61 / 67</div>
+          <img src="images/cats/Phoebe_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">62 / 67</div>
+          <img src="images/cats/Sabine_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">63 / 67</div>
+          <img src="images/cats/Scratch_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">64 / 67</div>
+          <img src="images/cats/Skinny1_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">65 / 67</div>
+          <img src="images/cats/Skinny2_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">66 / 67</div>
+          <img src="images/cats/SophieS_commission.jpg">
+        </div>
+        <div class="mySlides">
+          <div class="numbertext">67 / 67</div>
+          <img src="images/cats/Yeilin_commssion.jpg">
+        </div>
+
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+        <div class="caption-container">
+          <p id="caption"></p>
+        </div>
+
+        <!-- Modal thumbnails -->
+        <div class="thumbs-nav">
+          <a class="thumb-arrow" onclick="shiftThumbs(-1)">&#10094;</a>
+          <div class="modal-thumbs" id="modalThumbs">
+          <div class="column">
+            <img class="demo cursor" src="images/cats/AbbyT_commission.jpg" onclick="currentSlide(1)" alt="Emily commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/Allie_commission.jpg" onclick="currentSlide(2)" alt="Allie comission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/AmeliaJ_commission.jpg" onclick="currentSlide(3)" alt="Fish commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/AuburnW_commission3.jpg" onclick="currentSlide(4)" alt="Auburn">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/AnaliseV_commission.jpg" onclick="currentSlide(5)" alt="Jayden commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/AuburnW_commission6.jpg" onclick="currentSlide(6)" alt="Auburn">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/AuburnW_commission1.jpg" onclick="currentSlide(7)" alt="Maggie commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/EllianaB_commission.jpg" onclick="currentSlide(8)" alt="ElilianaB">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/AuburnW_commission2.jpg" onclick="currentSlide(9)" alt="Lucia">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/EmilyG_commission.jpg" onclick="currentSlide(10)" alt="Emily">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/AuburnW_commission4.jpg" onclick="currentSlide(11)" alt="Emily commission 2">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/FrancescaC_commission.jpg" onclick="currentSlide(12)" alt="Francesca">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/AuburnW_commission7.jpg" onclick="currentSlide(13)" alt="Emily commission 2">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/GabrielleW_commission1.jpg" onclick="currentSlide(14)" alt="Gabrielle">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/Bailey_commission.jpg" onclick="currentSlide(15)" alt="Emily commission 2">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/GabrielleW_commission2.jpg" onclick="currentSlide(16)" alt="Gabrielle">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/Batman_commission.jpg" onclick="currentSlide(17)" alt="Emily commission 2">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/HaleyB_commission2.jpg" onclick="currentSlide(18)" alt="Hayley">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/Bumby_commission.jpg" onclick="currentSlide(19)" alt="Emily commission 2">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/JadeB_commission.jpg" onclick="currentSlide(20)" alt="JadeB">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/ElizaG_commission.jpg" onclick="currentSlide(21)" alt="ElizaG commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/JaimeG_commssion.jpg" onclick="currentSlide(22)" alt="JaimeG commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/HaleyB_commission1.jpg" onclick="currentSlide(23)" alt="HaleyB commission1">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/Jess_commission2.jpg" onclick="currentSlide(24)" alt="Jess commission2">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/HollyC_commission.jpg" onclick="currentSlide(25)" alt="HollyC commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/JoshuaR_commission1.jpg" onclick="currentSlide(26)" alt="JoshuaR commission1">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/Indi_commission1.jpg" onclick="currentSlide(27)" alt="Indi commission1">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/JoshuaR_commission2.jpg" onclick="currentSlide(28)" alt="JoshuaR commission2">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/Jade_commission2.jpg" onclick="currentSlide(29)" alt="Jade commission2">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/KallieM_commission.jpg" onclick="currentSlide(30)" alt="KallieM commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/JaydenJ_commission1.jpg" onclick="currentSlide(31)" alt="JaydenJ commission1">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/KaylaH_commission1.jpg" onclick="currentSlide(32)" alt="KaylaH commission1">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/JaydenJ_commission2.jpg" onclick="currentSlide(33)" alt="JaydenJ commission2">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/LaurenC_commission1.jpg" onclick="currentSlide(34)" alt="LaurenC commission1">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/Jess_commission1.jpg" onclick="currentSlide(35)" alt="Jess commission1">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/LiviaB_commission.jpg" onclick="currentSlide(36)" alt="LiviaB commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/KaylaH_commission2.jpg" onclick="currentSlide(37)" alt="KaylaH commission2">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/LorisL_commission2.jpg" onclick="currentSlide(38)" alt="LorisL commission2">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/Kittykitty_commission.jpg" onclick="currentSlide(39)" alt="Kittykitty commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/Millie_commission.jpg" onclick="currentSlide(40)" alt="Millie commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/LaurenC_commission2.jpg" onclick="currentSlide(41)" alt="LaurenC commission2">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/Miryam_commission.jpg" onclick="currentSlide(42)" alt="Miryam commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/LaurenC_commission3.jpg" onclick="currentSlide(43)" alt="LaurenC commission3">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/SarahS_commission.jpg" onclick="currentSlide(44)" alt="SarahS commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/LorisL_commission1.jpg" onclick="currentSlide(45)" alt="LorisL commission1">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/SkylarU_commission.jpg" onclick="currentSlide(46)" alt="SkylarU commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/MacyH_commission.jpg" onclick="currentSlide(47)" alt="MacyH commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/ToddG_commission.jpg" onclick="currentSlide(48)" alt="ToddG commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/MacyH_commission1.jpg" onclick="currentSlide(49)" alt="MacyH commission1">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/ToddG_commission2.jpg" onclick="currentSlide(50)" alt="ToddG commission2">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/MadisonS_commission.jpg" onclick="currentSlide(51)" alt="MadisonS commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/ToddG_commission3.jpg" onclick="currentSlide(52)" alt="ToddG commission3">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/Maggie_commission.jpg" onclick="currentSlide(53)" alt="Maggie commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/ToddG_commission4.jpg" onclick="currentSlide(54)" alt="ToddG commission4">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/MercedesG_commission.jpg" onclick="currentSlide(55)" alt="MercedesG commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/VictoriaM_commission.jpg" onclick="currentSlide(56)" alt="VictoriaM commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/Moose_commission.jpg" onclick="currentSlide(57)" alt="Moose commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/dogs/Yorkies_commission.jpg" onclick="currentSlide(58)" alt="Yorkies commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/Oliver_commission.jpg" onclick="currentSlide(59)" alt="Oliver commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/ParkerF_commission.jpg" onclick="currentSlide(60)" alt="ParkerF commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/Phoebe_commission.jpg" onclick="currentSlide(61)" alt="Phoebe commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/Sabine_commission.jpg" onclick="currentSlide(62)" alt="Sabine commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/Scratch_commission.jpg" onclick="currentSlide(63)" alt="Scratch commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/Skinny1_commission.jpg" onclick="currentSlide(64)" alt="Skinny1 commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/Skinny2_commission.jpg" onclick="currentSlide(65)" alt="Skinny2 commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/SophieS_commission.jpg" onclick="currentSlide(66)" alt="SophieS commission">
+          </div>
+          <div class="column">
+            <img class="demo cursor" src="images/cats/Yeilin_commssion.jpg" onclick="currentSlide(67)" alt="Yeilin commission">
+          </div>
+          </div>
+          <a class="thumb-arrow" onclick="shiftThumbs(1)">&#10095;</a>
+        </div>
+
+      </div>
+    </div>
+
+    <script>
+      function openModal() {
+        document.getElementById("myModal").style.display = "block";
+      }
+
+      function closeModal() {
+        document.getElementById("myModal").style.display = "none";
+      }
+
+      function shiftThumbs(direction) {
+        var strip = document.getElementById("modalThumbs");
+        var thumb = strip.querySelector(".column");
+        var thumbWidth = thumb ? thumb.offsetWidth : 80;
+        var gap = 6;
+        strip.scrollBy({ left: direction * (thumbWidth + gap) * 5, behavior: "smooth" });
+      }
+
+      var slideIndex = 1;
+      showSlides(slideIndex);
+
+      function plusSlides(n) {
+        showSlides(slideIndex += n);
+      }
+
+      function currentSlide(n) {
+        showSlides(slideIndex = n);
+      }
+
+      function showSlides(n) {
+        var slides = document.getElementsByClassName("mySlides");
+        var dots = document.getElementsByClassName("demo");
+        //var captionText = document.getElementById("caption");
+        if (n > slides.length) { slideIndex = 1; }
+        if (n < 1) { slideIndex = slides.length; }
+        for (var i = 0; i < slides.length; i++) {
+          slides[i].style.display = "none";
+        }
+        for (var i = 0; i < dots.length; i++) {
+          dots[i].className = dots[i].className.replace(" active", "");
+        }
+        slides[slideIndex - 1].style.display = "block";
+        dots[slideIndex - 1].className += " active";
+        captionText.innerHTML = dots[slideIndex - 1].alt;
+        dots[slideIndex - 1].scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      }
+    </script>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2026 Tacturi &mdash; tacturicommissions@gmail.com
+  </footer>
+  
+  </body>
+</html>

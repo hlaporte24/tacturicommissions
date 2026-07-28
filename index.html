@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Mukta+Mahee:wght=200;300;400;500;600;700;800&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+    </style>
+    <title>Tacturi &mdash; Custom Pet Portraits</title>
+</head>
+<body>
+    <img id="logo" class="logo-desktop" src="images/desktoplogo2.jpg" alt="Tacturi Logo">
+    <img class="logo-mobile" src="images/logo.png" alt="Tacturi Logo">
+
+    <div class="site-nav">
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776; Menu</button>
+        <ul>
+            <li><a href="index.html" class="mukta-mahee-regular">Home</a></li>
+            <li><a href="about.html" class="mukta-mahee-regular">About</a></li>
+            <li><a href="commissions.html" class="mukta-mahee-regular">Commissions</a></li>
+            <li><a href="gallery.html" class="mukta-mahee-regular">Gallery</a></li>
+            <li><a href="contact.html" class="mukta-mahee-regular">Contact</a></li>
+        </ul>
+    </div>
+    <script src="Nav.js"></script>
+
+    <!-- Hero: headline + tagline + primary CTA, no bio text here -->
+    <section>
+        <div class="intro">
+            <div class="intro-photo-wrap">
+                <img src="images/other/JaydenJ_commission3.png" alt="Custom pet portrait example">
+            </div>
+            <div class="intro-text">
+                <h2>Custom Pet Portraits!</h2>
+                <div class="hero-cta">
+                    <a href="commissions.html" class="cta-button">Commission a portrait</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Bio intro -->
+<section class="bio-section">
+    <div class="intro intro--bio">
+
+        <div class="bio-text">
+            <h2>Hi, I'm Lucia!</h2>
+
+            <p>
+                I started my pet portrait business on a whim one night, posting a TikTok that advertised my illustrations for only $10 each! I woke up the next morning with 400+ emails in my inbox, and was immediately overwhelmed with the interest in my work. Since then, I've built a more sustainable system for selling my art, learned not to undercharge for my effort, and found a wonderful community of pet lovers who support what I do. Now, I have created over 300 portraits, and I continue the excitement on where my business will lead me into the future. Thanks for checking out my art!
+            </p>
+        </div>
+
+        <div class="intro-photo-wrap">
+            <img src="images/memememe.png" alt="Lucia">
+        </div>
+
+    </div>
+</section>
+
+    <!-- Featured work: 4 across x 2 rows (8 photos) on desktop,
+         2x2 (first 4 only) on mobile — see .featured-grid in CSS -->
+    <section class="how-section">
+        <h2 class="section-title">Recent portraits</h2>
+        <div class="featured-grid">
+            <div class="column">
+                <a href="gallery.html"><img src="images/cats/AbbyT_commission.jpg" alt="Cat portrait" class="hover-shadow"></a>
+            </div>
+            <div class="column">
+                <a href="gallery.html"><img src="images/dogs/Allie_commission.jpg" alt="Dog portrait" class="hover-shadow"></a>
+            </div>
+            <div class="column">
+                <a href="gallery.html"><img src="images/cats/AmeliaJ_commission.jpg" alt="Cat portrait" class="hover-shadow"></a>
+            </div>
+            <div class="column">
+                <a href="gallery.html"><img src="images/dogs/AuburnW_commission3.jpg" alt="Dog portrait" class="hover-shadow"></a>
+            </div>
+            <div class="column">
+                <a href="gallery.html"><img src="images/cats/Bailey_commission.jpg" alt="Cat portrait" class="hover-shadow"></a>
+            </div>
+            <div class="column">
+                <a href="gallery.html"><img src="images/dogs/GabrielleW_commission1.jpg" alt="Dog portrait" class="hover-shadow"></a>
+            </div>
+            <div class="column">
+                <a href="gallery.html"><img src="images/cats/AnaliseV_commission.jpg" alt="Cat portrait" class="hover-shadow"></a>
+            </div>
+            <div class="column">
+                <a href="gallery.html"><img src="images/dogs/AuburnW_commission6.jpg" alt="Dog portrait" class="hover-shadow"></a>
+            </div>
+        </div>
+        <p style="text-align: center; margin-top: 24px;">
+            <a href="gallery.html" class="link-gold">See the full gallery &rarr;</a>
+        </p>
+    </section>
+
+    <!-- Condensed process -->
+    <section>
+        <h2 class="section-title">How it works</h2>
+        <div class="step-cols">
+            <div class="step-col">
+                <div class="step-number">1</div>
+                <h3>Fill out the form</h3>
+                <p>Tell me about your pet(s) and how many portraits you'd like.</p>
+            </div>
+            <div class="step-col">
+                <div class="step-number">2</div>
+                <h3>Get your quote</h3>
+                <p>I'll follow up within 24 hours with a quote and request any photos I need.</p>
+            </div>
+            <div class="step-col">
+                <div class="step-number">3</div>
+                <h3>Receive your portrait</h3>
+                <p>Ready within 21 days, with the options of a printable digital scan or the physical portrait.</p>
+            </div>
+        </div>
+        <p style="text-align: center; margin-top: 28px;">
+            <a href="about.html#how-it-works" class="link-gold">Read the full process &rarr;</a>
+        </p>
+    </section>
+
+    <div class="cat-bleed-wrap">
+      <div class="dog-bleed-wrap">
+        <img src="images/mrowwwwww.png" alt="" class="cat-bleed">
+        <img src="images/doggy.png" alt="" class="dog-bleed">
+
+        <!-- Pricing teaser -->
+        <section class="how-section">
+            <h2 class="section-title">Pricing</h2>
+            <div class="pricing-teaser">
+                <p>Digital scans start at <strong>$40</strong> per portrait, and physical 4×6&Prime; prints start at <strong>$80</strong> (free US shipping).</p>
+                <p><a href="about.html#pricing" class="link-gold">View the full pricing breakdown &rarr;</a></p>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <h2 class="section-title">Ready to commission your pet's portrait?</h2>
+            <p style="text-align: center; max-width: 560px; margin: 0 auto 8px; color: #444; line-height: 1.75;">
+                Slots open up a couple times a month and go quickly &mdash; fill out a request and I'll follow up within 24 hours.
+            </p>
+            <p style="text-align: center;">
+                <a href="commissions.html" class="cta-button">Start your request</a>
+            </p>
+        </section>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2026 Tacturi &mdash; tacturicommissions@gmail.com
+    </footer>
+
+</body>
+</html>

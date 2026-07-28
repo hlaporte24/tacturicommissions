@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Mukta+Mahee:wght=200;300;400;500;600;700;800&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+    </style>
+    <title>Commissions</title>
+</head>
+<body>
+    <img id="logo" class="logo-desktop" src="images/desktoplogo2.jpg" alt="Tacturi Logo">
+    <img class="logo-mobile" src="images/logo.png" alt="Tacturi Logo">
+
+    <div class="site-nav">
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776; Menu</button>
+        <ul>
+            <li><a href="index.html" class="mukta-mahee-regular">Home</a></li>
+            <li><a href="about.html" class="mukta-mahee-regular">About</a></li>
+            <li><a href="commissions.html" class="mukta-mahee-regular">Commissions</a></li>
+            <li><a href="gallery.html" class="mukta-mahee-regular">Gallery</a></li>
+            <li><a href="contact.html" class="mukta-mahee-regular">Contact</a></li>
+        </ul>
+    </div>
+    <script src="Nav.js"></script>
+
+    <section class="commission-section">
+        <!-- Hero Header (Stays visible either way) -->
+        <div class="commission-hero">
+            <img class="commission-cat" src="images/hicat.png" alt="Illustration of a calico cat swatting a ball of yarn">
+            <h1 class="commission-heading arvo-bold">Submit a commission request!</h1>
+        </div>
+
+        <!-- ACTIVE STATE: Contains both Form + Info Layout -->
+        <div class="commission-layout" id="commissionActiveContainer">
+            <!-- Left: Form -->
+            <div class="commission-form-col">
+                <form id="myGoogleForm" class="commission-form">
+                    <div class="form-field">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="Name" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="Email" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="portraits"># of portraits</label>
+                        <select id="portraits" name="Portraits" required>
+                            <option value="" disabled selected>Select</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4+">4+</option>
+                        </select>
+                    </div>
+
+                    <!-- Only shown when "4+" is picked, since that count is ambiguous -->
+                    <div class="form-field" id="portraitsCountWrapper" style="display: none;">
+                        <label for="portraitsExact">Exact number of portraits:</label>
+                        <input type="number" id="portraitsExact" name="PortraitsExact" min="4" max="20">
+                    </div>
+
+                    <!-- One "pets in this portrait" dropdown gets generated per portrait -->
+                    <div id="petsPerPortraitFields"></div>
+
+                    <div class="form-field">
+                        <label for="message">Additional comments/questions</label>
+                        <textarea id="message" name="Message"></textarea>
+                    </div>
+
+                    <button type="submit">Submit</button>
+                </form>
+                <p id="responseMessage"></p>
+            </div>
+
+            <!-- Right: Info guidelines and illustrative flowers -->
+            <div class="commission-info-col">
+                <div class="commission-info">
+                    <p><strong><u>Please refer to my <a href="about.html#pricing" class="link-gold">pricing breakdown</a> before submitting.</u></strong></p>
+                    <p>What I need from you in this form:</p>
+                    <ul>
+                        <li>Your name</li>
+                        <li>Your email</li>
+                        <li>The number of portraits you are requesting</li>
+                        <li>The number of pets that will be in each portrait</li>
+                        <li>Any additional comments or questions</li>
+                    </ul>
+                    <p>Upon filling out this form, I will send you an email from <a href ="tacturicommissions@gmail.com" class="link-pink">tacturicommissions@gmail.com</a> within 24 hours requesting additional information, such as photos, special requests, and payment. I will also give you an initial quote based on what you've filled out in this form.</p>
+                    <p>Wondering what else to expect? Check out my <a href="about.html" class="link-pink">about</a> page which has information about my process and frequently asked questions!</p>
+                </div>
+
+                <!-- Flowers render side-by-side cleanly here -->
+                <div class="commission-decorations" id="commissionDecorations">
+                    <img src="images/flo1.png" alt="" class="flower">
+                    <img src="images/flo2.png" alt="" class="flower">
+                </div>
+            </div>
+        </div>
+
+        <!-- CLOSED STATE: Replaces the entire box layout below the header -->
+        <div class="commission-closed" id="commissionClosed" style="display: none;">
+            <h2 class="commission-closed-title">Commissions are currently closed!</h2>
+            <p class="commission-closed-text">Wondering when commissions will open again?</p>
+            <p class="commission-closed-text commission-closed-date" id="reopenDate">Come back soon!</p>
+            <p class="commission-closed-social-label">Stay up to date on my socials:</p>
+
+            <div class="commission-social-bar">
+                <a href="https://instagram.com/tacturicommissions" target="_blank" rel="noopener" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2" y="2" width="20" height="20" rx="6" stroke="white" stroke-width="2"/>
+                        <circle cx="12" cy="12" r="4.5" stroke="white" stroke-width="2"/>
+                        <circle cx="17.2" cy="6.8" r="1.2" fill="white"/>
+                    </svg>
+                </a>
+                <a href="https://tiktok.com/@tacturicommissions" target="_blank" rel="noopener" aria-label="TikTok">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M16 3c.3 2.1 1.7 3.6 4 3.8V9.9c-1.4 0-2.7-.4-3.8-1.2v6.4a5.6 5.6 0 1 1-4.8-5.5v3.1a2.5 2.5 0 1 0 1.8 2.4V3h2.8Z" fill="white"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 Tacturi &mdash; tacturicommissions@gmail.com
+    </footer>
+
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbzYvNl92SyBu5KLKNg224hq025PTcfD7KBNkhrhPcsgHyMc3QSbf0F7fu6oOmI9FaeM/exec';
+        const form = document.getElementById('myGoogleForm');
+        const responseMessage = document.getElementById('responseMessage');
+        const commissionActiveContainer = document.getElementById('commissionActiveContainer');
+        const commissionClosed = document.getElementById('commissionClosed');
+        const reopenDateEl = document.getElementById('reopenDate');
+
+        // ── Dynamic "pets per portrait" dropdowns ──
+        const portraitsSelect = document.getElementById('portraits');
+        const portraitsCountWrapper = document.getElementById('portraitsCountWrapper');
+        const portraitsExactInput = document.getElementById('portraitsExact');
+        const petsFieldsContainer = document.getElementById('petsPerPortraitFields');
+
+        function buildPetsFields(count) {
+            petsFieldsContainer.innerHTML = '';
+            for (let i = 1; i <= count; i++) {
+                const wrapper = document.createElement('div');
+                wrapper.className = 'form-field';
+
+                const label = document.createElement('label');
+                label.setAttribute('for', `petsPortrait${i}`);
+                label.textContent = `How many pets in portrait ${i}?`;
+
+                const select = document.createElement('select');
+                select.id = `petsPortrait${i}`;
+                select.name = `PetsInPortrait${i}`;
+                select.required = true;
+
+                const defaultOption = document.createElement('option');
+                defaultOption.value = '';
+                defaultOption.disabled = true;
+                defaultOption.selected = true;
+                defaultOption.textContent = 'Select';
+                select.appendChild(defaultOption);
+
+                ['1', '2', '3', '4+'].forEach(v => {
+                    const opt = document.createElement('option');
+                    opt.value = v;
+                    opt.textContent = v;
+                    select.appendChild(opt);
+                });
+
+                wrapper.appendChild(label);
+                wrapper.appendChild(select);
+                petsFieldsContainer.appendChild(wrapper);
+            }
+        }
+
+        function handlePortraitsChange() {
+            const value = portraitsSelect.value;
+
+            if (value === '4+') {
+                // Ambiguous count — ask for the exact number before building fields
+                portraitsCountWrapper.style.display = 'block';
+                portraitsExactInput.required = true;
+                petsFieldsContainer.innerHTML = '';
+                return;
+            }
+
+            portraitsCountWrapper.style.display = 'none';
+            portraitsExactInput.required = false;
+
+            const count = parseInt(value, 10);
+            if (!isNaN(count) && count > 0) {
+                buildPetsFields(count);
+            } else {
+                petsFieldsContainer.innerHTML = '';
+            }
+        }
+
+        portraitsSelect.addEventListener('change', handlePortraitsChange);
+
+        portraitsExactInput.addEventListener('input', () => {
+            const count = parseInt(portraitsExactInput.value, 10);
+            if (!isNaN(count) && count >= 4) {
+                buildPetsFields(count);
+            } else {
+                petsFieldsContainer.innerHTML = '';
+            }
+        });
+
+        // ── Existing form / availability logic ──
+        function showClosedState(reopenMessage) {
+            if (reopenMessage) {
+                reopenDateEl.textContent = reopenMessage;
+            }
+            // Swap display modes completely
+            commissionActiveContainer.style.display = 'none';
+            commissionClosed.style.display = 'block';
+        }
+
+        // Check availability state on load
+        fetch(scriptURL)
+            .then(res => res.json())
+            .then(data => {
+                if (data.isFull) {
+                    showClosedState(data.reopenMessage);
+                }
+            })
+            .catch(error => console.error('Could not check commission status:', error));
+
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+            responseMessage.textContent = 'Submitting...';
+            const formData = new FormData(form);
+
+            fetch(scriptURL, { method: 'POST', body: formData })
+                .then(res => res.json())
+                .then(data => {
+                    if (data.result === 'closed') {
+                        responseMessage.textContent = '';
+                        showClosedState();
+                        return;
+                    }
+                    responseMessage.textContent = 'Success! Your request was submitted.';
+                    form.reset();
+                })
+                .catch(error => {
+                    responseMessage.textContent = 'Error! Something went wrong.';
+                    console.error('Error!', error.message);
+                });
+        });
+    </script>
+</body>
+</html>
